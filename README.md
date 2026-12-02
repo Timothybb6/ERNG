@@ -8,7 +8,8 @@ SCRAM
 
 ## How to Use
 
-IDK
+[CLickME](https://timothybb6.github.io/ERNG/)
+
 
 ## Use Cases
 
